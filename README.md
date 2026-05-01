@@ -6,7 +6,7 @@
 
 - 🌱 Expanding my knowledge in [Node.js](https://nodejs.org/en/learn/getting-started/introduction-to-nodejs) and [AWS](https://docs.aws.amazon.com/?nc2=h_ql_doc_do)
 
-- 👨‍🎓 Studying **Computer Science and Econometrics** at the Białystok University of Technology (*7th semester*)
+- 👨‍🎓 Master’s student in **Computer Science** at the Białystok University of Technology (_1st year_)
 
 - 📫 How to reach me: **kubapawlak1051@wp.pl**
 
