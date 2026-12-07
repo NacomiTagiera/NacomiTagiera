@@ -4,7 +4,7 @@
 
 - ♟️ My recent project - **[KosakChess](https://www.kosakchess.com)** - learning management system with chess courses
 
-- 🌱 Expanding my knowledge in [Node.js](https://nodejs.org/en/learn/getting-started/introduction-to-nodejs) and [AWS](https://docs.aws.amazon.com/?nc2=h_ql_doc_do)
+- 🌱 Expanding my knowledge in [Go](https://go.dev) and [AWS](https://docs.aws.amazon.com/?nc2=h_ql_doc_do)
 
 - 👨‍🎓 Master’s student in **Computer Science** at the Białystok University of Technology (_1st year_)
 
